@@ -13,7 +13,7 @@
       <tr>
         <td><a href="https://developers.line.biz/console/">https://developers.line.biz/console/</a></td>
         <td>
-          <img style="height: 50px;" src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f">
+          <img style="width: 100px; height: 100px;" src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f">
         </td>
         <td>プロバイダー名</td>
         <td>原則としてMongoDBのaccount.labelと揃える</td>
