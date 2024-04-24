@@ -1,3 +1,23 @@
+<table>
+  <tr>
+    <th>Header 1</th>
+    <th>Header 2</th>
+    <th>Header 3</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" alt="Sample Image" style="width: 100px; height: 100px;"></td>
+    <td>Data 1</td>
+    <td>Data 2</td>
+  </tr>
+  <tr>
+    <td>Data 3</td>
+    <td>Data 4</td>
+    <td>Data 5</td>
+  </tr>
+</table>
+
+
+
 <div style="overflow-x: auto; width: 100%;">
   <table style="table-layout: fixed; width: auto;">
     <thead>
