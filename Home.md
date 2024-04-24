@@ -34,7 +34,7 @@
     <tbody>
       <tr>
         <td><a href="https://developers.line.biz/console/">https://developers.line.biz/console/</a></td>
-        <td>
+        <td style="width: 100px;">
           <img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" style="width: 100px; height: 100px;">
         </td>
         <td>プロバイダー名</td>
