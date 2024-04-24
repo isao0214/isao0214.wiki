@@ -5,7 +5,9 @@
     <th>Header 3</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" alt="Sample Image" style="width: 100px; height: 100px;"></td>
+    <td>
+<img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" style="width: 100px; height: 100px;">
+</td>
     <td>Data 1</td>
     <td>Data 2</td>
   </tr>
@@ -33,7 +35,7 @@
       <tr>
         <td style="width: 200px;"><a href="https://developers.line.biz/console/">https://developers.line.biz/console/</a></td>
         <td style="width: 200px;">
-          <img style="width: 100px;" src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f">
+          <img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" style="width: 100px; height: 100px;">
         </td>
         <td style="width: 200px;">プロバイダー名</td>
         <td style="width: 200px;">原則としてMongoDBのaccount.labelと揃える</td>
