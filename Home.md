@@ -33,13 +33,13 @@
     </thead>
     <tbody>
       <tr>
-        <td style="width: 200px;"><a href="https://developers.line.biz/console/">https://developers.line.biz/console/</a></td>
-        <td style="width: 200px;">
+        <td><a href="https://developers.line.biz/console/">https://developers.line.biz/console/</a></td>
+        <td>
           <img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" style="width: 100px; height: 100px;">
         </td>
-        <td style="width: 200px;">プロバイダー名</td>
-        <td style="width: 200px;">原則としてMongoDBのaccount.labelと揃える</td>
-        <td style="width: 200px;">
+        <td>プロバイダー名</td>
+        <td>原則としてMongoDBのaccount.labelと揃える</td>
+        <td>
           <ul>
             <li><a href="https://developers.line.biz/ja/docs/line-developers-console/overview/#provider">https://developers.line.biz/ja/docs/line-developers-console/overview/#provider</a>
               <ul>
