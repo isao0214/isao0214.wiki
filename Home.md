@@ -1,13 +1,11 @@
 <table>
   <tr>
-    <th>Header 1</th>
+    <th style="width: 300px;">Header 1</th>
     <th>Header 2</th>
     <th>Header 3</th>
   </tr>
   <tr>
-    <td>
-<img src="https://github.com/lograph-co/core/assets/17057806/41fe6f81-1dff-4db0-84e7-b145bf18ff3f" style="width: 100px; height: 100px;">
-</td>
+    <td><img src="https://example.com/image.jpg" alt="Sample Image" style="width: 100%; height: auto;"></td>
     <td>Data 1</td>
     <td>Data 2</td>
   </tr>
@@ -17,7 +15,6 @@
     <td>Data 5</td>
   </tr>
 </table>
-
 
 
 <div>
