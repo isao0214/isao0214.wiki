@@ -25,7 +25,7 @@
     <thead>
       <tr>
         <th>URL</th>
-        <th>UI</th>
+        <th style="width: 100px;">UI</th>
         <th>項目</th>
         <th>入力値</th>
         <th>説明(LINEドキュメント引用)</th>
