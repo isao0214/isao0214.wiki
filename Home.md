@@ -20,8 +20,8 @@
 
 
 
-<div style="overflow-x: auto; width: 100%;">
-  <table style="table-layout: fixed; width: auto;">
+<div>
+  <table>
     <thead>
       <tr>
         <th>URL</th>
